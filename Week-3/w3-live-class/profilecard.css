@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+
+#profile-block{
+    background-color: lightcoral;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 200px;
+    height: 350px;
+    margin: 30px;
+    border: 5px solid black;
+}
+
+.top-block{
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-picture{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    
+}
+
+.text-block{
+    text-align: center;
+}
+
+.description{
+    text-align: center;
+}
