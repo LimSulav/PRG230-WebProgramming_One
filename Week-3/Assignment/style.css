@@ -1,0 +1,119 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+@media (max-width: 480px){
+    .right-side{
+        display: flex;
+    }
+
+    ul{
+        list-style-type: circle;
+        flex-direction: column;
+    }
+
+}
+
+/* 
+Top Section Part  */
+
+#Top-Section{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 30px;
+    background-color: rgb(240, 172, 172);
+}
+
+.left-side,
+.right-side{
+    display: flex;
+    gap: 16px;
+}
+
+ul{
+    display: flex;
+    gap: 16px;
+    list-style-type: none;
+}
+
+/* Main Banner */
+#Main_Banner{
+    background-image: url(https://media.istockphoto.com/id/2167582673/photo/nepali-meal-of-daal-bhaat-tarkari-thakali-thali-meat-rice-vegetables-and-pickle-dhido-meal.jpg?s=1024x1024&w=is&k=20&c=goh1jTgeWbHcszbiR_b7d8Oq27Nhr8uLa-sXap84M5M=);
+    background-position: right;
+    display: flex;
+    height: 350px;
+    align-items: flex-start;
+    padding-top: 50px;
+    padding-left: 100px;
+
+}
+
+.banner_text_heading{
+    font-size: 30px;
+}
+
+.banner_text_middle{
+    font-size: 15px;
+}
+
+.banner_text_heading,
+.banner_text_middle,
+.banner_button{
+    margin: 15px;
+}
+
+/* 2nd Section */
+.Info_Title{
+    text-align: center;
+    background-color: lightgrey;
+    padding: 50px 0px;
+}
+
+.Info_Section{
+    background-color: lightgrey;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+.bestfood_container,
+.honestreviews_container,
+.convenient_container{
+    background-color: white;
+    border: black solid 1px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.search_icon{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    
+}
+
+.star_icon{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.thumb_icon{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+p{
+    margin: 0;
+}

@@ -1,0 +1,31 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.main_title{
+    text-align: center;
+    border: black solid 1px;
+    background-color: rgba(211, 211, 211, 0.678);
+}
+
+.text_box{
+    text-align: left;
+    border: black solid 1px;
+    background-color: rgba(255, 160, 122, 0.432);
+    padding: 20px 40px;
+    font-size: larger;
+}
+
+.list_reasons{
+    border: black solid 1px;
+    background-color: rgba(255, 160, 122, 0.432);
+    padding: 20px 40px;
+    font-size: larger;
+}
+
+a{
+    display: flex;
+    justify-content: center;
+    padding: 40px 0px;
+}
