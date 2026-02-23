@@ -3,12 +3,11 @@ body{
     padding: 0;
 }
 
-/* Top Section */
+
 #Top-Section{
     background-color: #f8f1ea;
 }
 
-/* Main Banner */
 #Main_Banner{
     padding: 50px;
 }
@@ -21,17 +20,16 @@ body{
     font-size: 16px;
 }
 
-/* Three Reasons */
 .three-reasons img{
     width: 60px;
 }
 
-/* Bottom Banner */
+
 .bottom-banner{
     background-color: #f3e6dc;
 }
 
-/* Footer */
+
 .footer{
     background-color: #f8f1ea;
 }

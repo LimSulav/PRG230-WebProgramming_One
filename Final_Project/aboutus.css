@@ -5,7 +5,7 @@ body{
 }
 
 
-/* Top Section */
+
 #Top-Section{
     background-color: #f0e4dc;
 }
@@ -17,7 +17,7 @@ body{
 }
 
 
-/* About Title */
+
 .About_Title{
     background-color: #f4ebe4;
 }
@@ -27,14 +27,14 @@ body{
 }
 
 
-/* About Content */
+
 .About_Content p{
     font-size: 18px;
     line-height: 1.8;
 }
 
 
-/* Why Section */
+
 .Why_Section{
     background-color: #f4ebe4;
 }
@@ -55,16 +55,13 @@ body{
 }
 
 
-/* Footer */
+
 .footer{
     background-color: #e9ddd5;
 }
 
 
-/* 
-Media Query Section 
-Very basic adjustments
-*/
+
 
 @media screen and (max-width: 768px){
 
