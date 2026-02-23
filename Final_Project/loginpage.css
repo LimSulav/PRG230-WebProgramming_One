@@ -1,0 +1,12 @@
+body {
+    background-color: #fff8f0;
+}
+
+.form-title {
+    color: #ff9351;
+    font-weight: bold;
+}
+
+.card {
+    border-radius: 10px;
+}

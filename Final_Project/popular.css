@@ -1,0 +1,23 @@
+.nav-link-custom{
+    text-decoration: none;
+    color: black;
+}
+
+.nav-link-custom:hover{
+    text-decoration: underline;
+}
+
+.food-card img{
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Basic Media Query */
+
+@media screen and (max-width: 768px){
+
+    .food-card img{
+        height: 150px;
+    }
+
+}

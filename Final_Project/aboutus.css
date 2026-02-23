@@ -1,0 +1,93 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #f4ebe4;
+}
+
+
+/* Top Section */
+#Top-Section{
+    background-color: #f0e4dc;
+}
+
+.left-side,
+.right-side{
+    display: flex;
+    gap: 16px;
+}
+
+
+/* About Title */
+.About_Title{
+    background-color: #f4ebe4;
+}
+
+.About_Title h1{
+    font-size: 40px;
+}
+
+
+/* About Content */
+.About_Content p{
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* Why Section */
+.Why_Section{
+    background-color: #f4ebe4;
+}
+
+.why-item{
+    align-items: center;
+}
+
+.icon{
+    background-color: #d8a97f;
+    color: white;
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    line-height: 35px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+
+/* Footer */
+.footer{
+    background-color: #e9ddd5;
+}
+
+
+/* 
+Media Query Section 
+Very basic adjustments
+*/
+
+@media screen and (max-width: 768px){
+
+    .right-side{
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .About_Title h1{
+        font-size: 28px;
+    }
+
+    .About_Content p{
+        font-size: 16px;
+    }
+
+    .why-item{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .icon{
+        margin-bottom: 10px;
+    }
+
+}
